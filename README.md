@@ -25,6 +25,12 @@ re-implements the architecture from scratch on synthetic data, from general
 knowledge and public documentation. The models are placeholders and **the
 numbers they produce mean nothing**; the structure is the point.
 
+## Watch
+
+- Video walkthrough: [One Model for AI Agents, Excel, Notebooks: MCP, REST, Versions](https://youtu.be/I3IkM0eAz2M)
+- Video walkthrough: [Build an MCP Server in Python with FastMCP (Tool Design Tips)](https://youtu.be/Pp4cWY8UY1A)
+- Video walkthrough: [Why We Deleted Our Router: How AI Assistant Architecture Evolves](https://youtu.be/qyIx7N01r9I)
+
 ## What it does
 
 | | |
